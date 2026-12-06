@@ -1,0 +1,9 @@
+fiscal_year,nasscom_rev_usd_b,nasscom_rev_restated_usd_b,nasscom_workforce_m,nasscom_net_additions,gcc_centers,gcc_rev_usd_b,gcc_workforce_m,notes
+FY19,181.0,181.0,4.10,187000,1250,40.4,1.40,NASSCOM SR & Zinnov FY19 baseline
+FY20,191.0,191.0,4.40,205000,,,,GCC intermediate year not separately indexed
+FY21,194.0,194.0,4.47,138000,1430,,,NASSCOM SR 2021
+FY22,227.0,227.0,5.00,450000,1500,,1.60,Peak pandemic digital hiring cycle
+FY23,245.0,245.0,5.40,290000,1600,46.0,1.75,GCC FY23 ~1.7-1.8M midpoint
+FY24,253.9,268.8,5.43,60000,1700,64.6,1.90,"NASSCOM SR2025/26 restated FY24 base to $268.8B; 2,975 GCC units"
+FY25,282.6,297.0,5.80,126000,1850,,2.10,SR2026 revised FY25 base to $297B
+FY26,315.0,315.0,5.95,135000,2117,98.4,2.36,"SR2026 est. ($10-12B direct AI rev); Zinnov FY26: 3,728 units, 250K+ AI/ML pros"

@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "project": "AI in Industries Till Now & How India's Job Market Has Changed",
+    "period": "FY19-FY26 (2017-2026 global benchmarks)",
+    "author": "Muhammed Musharaf"
+  },
+  "big5_it_panel": {
+    "n_firm_years": 40,
+    "n_growth_obs": 35,
+    "annual_aggregate": [
+      {
+        "fiscal_year": "FY19",
+        "era": "pre_genai",
+        "revenue_usd_b": 54.436,
+        "headcount": 1076422,
+        "rpe_usd": 50571.0,
+        "rev_yoy_pct": null,
+        "hc_yoy_pct": null,
+        "net_hc_change": null,
+        "idx_rev_fy19": 100.0,
+        "idx_hc_fy19": 100.0
+      },
+      {
+        "fiscal_year": "FY20",
+        "era": "pre_genai",
+        "revenue_usd_b": 58.182,
+        "headcount": 1146887,
+        "rpe_usd": 50730.0,
+        "rev_yoy_pct": 6.88,
+        "hc_yoy_pct": 6.55,
+        "net_hc_change": 70465,
+        "idx_rev_fy19": 106.88,
+        "idx_hc_fy19": 106.55
+      },
+      {
+        "fiscal_year": "FY21",
+        "era": "pre_genai",
+        "revenue_usd_b": 59.158,
+        "headcount": 1216623,
+        "rpe_usd": 48624.0,
+        "rev_yoy_pct": 1.68,
+        "hc_yoy_pct": 6.08,
+        "net_hc_change": 69736,
+        "idx_rev_fy19": 108.67,
+        "idx_hc_fy19": 113.02
+      },
+      {
+        "fiscal_year": "FY22",
+        "era": "pre_genai",
+        "revenue_usd_b": 69.853,
+        "headcount": 1509388,
+        "rpe_usd": 46279.0,
+        "rev_yoy_pct": 18.08,
+        "hc_yoy_pct": 24.06,
+        "net_hc_change": 292765,
+        "idx_rev_fy19": 128.32,
+        "idx_hc_fy19": 140.22
+      },
+      {
+        "fiscal_year": "FY23",
+        "era": "pre_genai",
+        "revenue_usd_b": 76.492,
+        "headcount": 1595117,
+        "rpe_usd": 47954.0,
+        "rev_yoy_pct": 9.5,
+        "hc_yoy_pct": 5.68,
+        "net_hc_change": 85729,
+        "idx_rev_fy19": 140.52,
+        "idx_hc_fy19": 148.19
+      },
+      {
+        "fiscal_year": "FY24",
+        "era": "genai_era",
+        "revenue_usd_b": 77.994,
+        "headcount": 1517531,
+        "rpe_usd": 51396.0,
+        "rev_yoy_pct": 1.96,
+        "hc_yoy_pct": -4.86,
+        "net_hc_change": -77586,
+        "idx_rev_fy19": 143.28,
+        "idx_hc_fy19": 140.98
+      },
+      {
+        "fiscal_year": "FY25",
+        "era": "genai_era",
+        "revenue_usd_b": 80.072,
+        "headcount": 1532254,
+        "rpe_usd": 52257.0,
+        "rev_yoy_pct": 2.66,
+        "hc_yoy_pct": 0.97,
+        "net_hc_change": 14723,
+        "idx_rev_fy19": 147.09,
+        "idx_hc_fy19": 142.35
+      },
+      {
+        "fiscal_year": "FY26",
+        "era": "genai_era",
+        "revenue_usd_b": 81.702,
+        "headcount": 1530073,
+        "rpe_usd": 53398.0,
+        "rev_yoy_pct": 2.04,
+        "hc_yoy_pct": -0.14,
+        "net_hc_change": -2181,
+        "idx_rev_fy19": 150.09,
+        "idx_hc_fy19": 142.14
+      }
+    ],
+    "era_comparison": {
+      "pre_genai_fy19_fy23": {
+        "years": 4,
+        "rev_start_b": 54.436,
+        "rev_end_b": 76.492,
+        "rev_delta_b": 22.055,
+        "rev_growth_pct": 40.52,
+        "rev_cagr_pct": 8.88,
+        "hc_start": 1076422,
+        "hc_end": 1595117,
+        "hc_delta": 518695,
+        "hc_growth_pct": 48.19,
+        "hc_cagr_pct": 10.33,
+        "jobs_per_1b_rev": 23517.9,
+        "rpe_start_usd": 50571.0,
+        "rpe_end_usd": 47954.0,
+        "rpe_change_pct": -5.18
+      },
+      "genai_era_fy23_fy26": {
+        "years": 3,
+        "rev_start_b": 76.492,
+        "rev_end_b": 81.702,
+        "rev_delta_b": 5.211,
+        "rev_growth_pct": 6.81,
+        "rev_cagr_pct": 2.22,
+        "hc_start": 1595117,
+        "hc_end": 1530073,
+        "hc_delta": -65044,
+        "hc_growth_pct": -4.08,
+        "hc_cagr_pct": -1.38,
+        "jobs_per_1b_rev": -12483.0,
+        "rpe_start_usd": 47954.0,
+        "rpe_end_usd": 53398.0,
+        "rpe_change_pct": 11.35
+      }
+    },
+    "firm_scorecard": [
+      {
+        "company": "HCLTech",
+        "rev_fy19_m": 8632.0,
+        "rev_fy23_m": 12586.0,
+        "rev_fy26_m": 14664.0,
+        "hc_fy19": 137796,
+        "hc_fy23": 225944,
+        "hc_fy26": 227181,
+        "rev_delta_pre_m": 3954.0,
+        "hc_delta_pre": 88148,
+        "rev_delta_genai_m": 2078.0,
+        "rev_pct_genai": 16.51,
+        "hc_delta_genai": 1237,
+        "hc_pct_genai": 0.55,
+        "rpe_fy19_usd": 62643.0,
+        "rpe_fy23_usd": 55704.0,
+        "rpe_fy26_usd": 64548.0,
+        "rpe_genai_gain_pct": 15.88
+      },
+      {
+        "company": "Infosys",
+        "rev_fy19_m": 11799.0,
+        "rev_fy23_m": 18212.0,
+        "rev_fy26_m": 20158.0,
+        "hc_fy19": 228123,
+        "hc_fy23": 343234,
+        "hc_fy26": 328594,
+        "rev_delta_pre_m": 6413.0,
+        "hc_delta_pre": 115111,
+        "rev_delta_genai_m": 1946.0,
+        "rev_pct_genai": 10.69,
+        "hc_delta_genai": -14640,
+        "hc_pct_genai": -4.27,
+        "rpe_fy19_usd": 51722.0,
+        "rpe_fy23_usd": 53060.0,
+        "rpe_fy26_usd": 61346.0,
+        "rpe_genai_gain_pct": 15.62
+      },
+      {
+        "company": "TCS",
+        "rev_fy19_m": 20913.0,
+        "rev_fy23_m": 27927.0,
+        "rev_fy26_m": 30017.0,
+        "hc_fy19": 417929,
+        "hc_fy23": 614795,
+        "hc_fy26": 584519,
+        "rev_delta_pre_m": 7014.0,
+        "hc_delta_pre": 196866,
+        "rev_delta_genai_m": 2090.0,
+        "rev_pct_genai": 7.48,
+        "hc_delta_genai": -30276,
+        "hc_pct_genai": -4.92,
+        "rpe_fy19_usd": 50040.0,
+        "rpe_fy23_usd": 45425.0,
+        "rpe_fy26_usd": 51353.0,
+        "rpe_genai_gain_pct": 13.05
+      },
+      {
+        "company": "Tech Mahindra",
+        "rev_fy19_m": 4970.5,
+        "rev_fy23_m": 6607.0,
+        "rev_fy26_m": 6385.0,
+        "hc_fy19": 121082,
+        "hc_fy23": 152400,
+        "hc_fy26": 147623,
+        "rev_delta_pre_m": 1636.5,
+        "hc_delta_pre": 31318,
+        "rev_delta_genai_m": -222.0,
+        "rev_pct_genai": -3.36,
+        "hc_delta_genai": -4777,
+        "hc_pct_genai": -3.13,
+        "rpe_fy19_usd": 41051.0,
+        "rpe_fy23_usd": 43353.0,
+        "rpe_fy26_usd": 43252.0,
+        "rpe_genai_gain_pct": -0.23
+      },
+      {
+        "company": "Wipro",
+        "rev_fy19_m": 8121.7,
+        "rev_fy23_m": 11159.5,
+        "rev_fy26_m": 10478.1,
+        "hc_fy19": 171492,
+        "hc_fy23": 258744,
+        "hc_fy26": 242156,
+        "rev_delta_pre_m": 3037.8,
+        "hc_delta_pre": 87252,
+        "rev_delta_genai_m": -681.4,
+        "rev_pct_genai": -6.11,
+        "hc_delta_genai": -16588,
+        "hc_pct_genai": -6.41,
+        "rpe_fy19_usd": 47359.0,
+        "rpe_fy23_usd": 43130.0,
+        "rpe_fy26_usd": 43270.0,
+        "rpe_genai_gain_pct": 0.33
+      }
+    ],
+    "econometrics": {
+      "pre_genai_ols": {
+        "n": 20,
+        "elasticity_beta": 0.8153,
+        "intercept": 0.0271,
+        "pearson_r": 0.7244,
+        "r2": 0.5247,
+        "p_value": 0.000304,
+        "se": 0.1829
+      },
+      "genai_era_ols": {
+        "n": 15,
+        "elasticity_beta": 0.5251,
+        "intercept": -0.0205,
+        "pearson_r": 0.4367,
+        "r2": 0.1907,
+        "p_value": 0.103654,
+        "se": 0.3
+      },
+      "pooled_interaction": {
+        "n": 35,
+        "k_params": 4,
+        "df_resid": 31,
+        "ssr": 0.07124437,
+        "sst": 0.23536307,
+        "r2": 0.6973,
+        "adj_r2": 0.668,
+        "params": {
+          "intercept": {
+            "coef": 0.027101,
+            "se": 0.017496,
+            "t_stat": 1.549,
+            "p_value": 0.131532
+          },
+          "d_log_rev": {
+            "coef": 0.815344,
+            "se": 0.162414,
+            "t_stat": 5.0202,
+            "p_value": 2e-05
+          },
+          "post_genai": {
+            "coef": -0.047578,
+            "se": 0.022199,
+            "t_stat": -2.1432,
+            "p_value": 0.040052
+          },
+          "post_x_d_log_rev": {
+            "coef": -0.29024,
+            "se": 0.411852,
+            "t_stat": -0.7047,
+            "p_value": 0.486245
+          }
+        }
+      },
+      "pooled_chow_test": {
+        "f_stat": 4.2868,
+        "df1": 2,
+        "df2": 31,
+        "p_value": 0.022715
+      },
+      "within_fe_interaction": {
+        "n": 35,
+        "k_params": 3,
+        "df_resid": 27,
+        "ssr": 0.06815281,
+        "sst": 0.22879344,
+        "r2": 0.7021,
+        "adj_r2": 0.6249,
+        "params": {
+          "d_log_rev": {
+            "coef": 0.823675,
+            "se": 0.172943,
+            "t_stat": 4.7627,
+            "p_value": 5.8e-05
+          },
+          "post_genai": {
+            "coef": -0.046972,
+            "se": 0.023439,
+            "t_stat": -2.004,
+            "p_value": 0.055193
+          },
+          "post_x_d_log_rev": {
+            "coef": -0.291812,
+            "se": 0.493908,
+            "t_stat": -0.5908,
+            "p_value": 0.559554
+          }
+        }
+      },
+      "within_fe_chow_test": {
+        "f_stat": 3.5094,
+        "df1": 2,
+        "df2": 27,
+        "p_value": 0.044177
+      },
+      "rpe_growth_welch_test": {
+        "pre_mean_pct": -1.0,
+        "post_mean_pct": 2.89,
+        "diff_pp": 3.88,
+        "t_stat": 2.4376,
+        "p_value": 0.020347
+      }
+    }
+  },
+  "gcc_and_macro": {
+    "cagrs_fy19_fy26_pct": {
+      "gcc_revenue": 13.56,
+      "gcc_workforce": 7.75,
+      "big5_revenue": 5.97,
+      "big5_workforce": 5.15,
+      "nasscom_revenue_restated": 8.24,
+      "nasscom_workforce": 5.46
+    },
+    "crossover_metrics": {
+      "big5_minus_gcc_fy19_b": 14.04,
+      "big5_minus_gcc_fy23_b": 30.49,
+      "big5_minus_gcc_fy24_b": 13.39,
+      "big5_minus_gcc_fy26_b": -16.7,
+      "gcc_lead_fy26_b": 16.7,
+      "estimated_crossover_fy": 2024.89,
+      "gcc_rev_per_employee_fy26_usd": 41695.0
+    },
+    "net_job_decomposition_fy23_fy26": {
+      "big5_it_net": -65044,
+      "gcc_net_fy23_26_est": 610000,
+      "gcc_net_fy24_26": 460000,
+      "nasscom_total_net": 550000,
+      "rest_of_ecosystem_implied": 5044
+    },
+    "macro_labor_intensity": {
+      "pre_fy19_23_rev_delta_b": 64.0,
+      "pre_fy19_23_hc_delta": 1300000,
+      "pre_jobs_per_1b_rev": 20313.0,
+      "post_fy23_26_rev_delta_b": 70.0,
+      "post_fy23_26_hc_delta": 550000,
+      "post_jobs_per_1b_rev": 7857.0,
+      "intensity_change_pct": -61.32
+    }
+  },
+  "mckinsey_adoption_funnel": {
+    "plateau_2018_2022": {
+      "slope_pp_per_yr": 0.4,
+      "r2": 0.0189,
+      "min_pct": 47.0,
+      "max_pct": 58.0
+    },
+    "surge_2022_2026": {
+      "slope_pp_per_yr": 11.1,
+      "r2": 0.91,
+      "start_pct": 50.0,
+      "end_pct": 89.0,
+      "acceleration_vs_plateau_x": 27.8
+    },
+    "funnel_2026": {
+      "adopt_pct": 89.0,
+      "worker_productivity_pct": 80.0,
+      "enterprise_scale_pct": 44.0,
+      "any_ebit_pct": 37.0,
+      "high_ebit_5pct_plus_pct": 6.0,
+      "adopt_to_scale_conv_pct": 49.4,
+      "adopt_to_any_ebit_conv_pct": 41.6,
+      "adopt_to_high_ebit_conv_pct": 6.7
+    }
+  },
+  "polarization_and_asymmetry": {
+    "naukri_2026": {
+      "n_months_total": 7,
+      "ai_ml_yoy": {
+        "n": 7,
+        "mean_pct": 27.86,
+        "min_pct": 20.0,
+        "max_pct": 33.0
+      },
+      "it_services_yoy": {
+        "n": 5,
+        "mean_pct": 0.4,
+        "min_pct": -7.0,
+        "max_pct": 11.0
+      },
+      "paired_ai_vs_it": {
+        "months": [
+          "2026-05",
+          "2026-06",
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "n": 5,
+        "ai_mean_pct": 26.0,
+        "it_mean_pct": 0.4,
+        "mean_spread_pp": 25.6,
+        "min_spread_pp": 20.0,
+        "max_spread_pp": 29.0,
+        "paired_t_stat": 15.6964,
+        "paired_p_value": 9.6e-05,
+        "wilcoxon_p_value": 0.0625
+      },
+      "auto_mean_pct": 22.0,
+      "senior_16p_mean_pct": 13.33,
+      "fresher_0_3y_mean_pct": 10.33
+    },
+    "gcc_hubs": {
+      "top2_share_pct": 48.0,
+      "top6_tier1_share_pct": 94.0,
+      "tier2_3_share_pct": 6.0,
+      "hhi_all_7_buckets": 1922.0,
+      "tier1_gini": 0.2305,
+      "bengaluru_est_workforce_k": 802.4
+    },
+    "talent_capital_asymmetry": {
+      "n_countries_paired": 7,
+      "us_to_india_2025_vc_ratio": 69.9,
+      "us_to_india_cum_vc_ratio": 42.82,
+      "india_to_us_skill_ratio": 1.43,
+      "countries": [
+        {
+          "country": "India",
+          "private_ai_inv_2025_usd_b": 4.09,
+          "cum_private_ai_inv_13_24_usd_b": 11.0,
+          "rel_ai_skill_penetration": 3.0,
+          "z_skill": 1.962,
+          "z_log_cap": -0.312,
+          "talent_surplus_index": 2.274
+        },
+        {
+          "country": "Germany",
+          "private_ai_inv_2025_usd_b": 3.89,
+          "cum_private_ai_inv_13_24_usd_b": 13.0,
+          "rel_ai_skill_penetration": 1.85,
+          "z_skill": 0.147,
+          "z_log_cap": -0.342,
+          "talent_surplus_index": 0.488
+        },
+        {
+          "country": "Singapore",
+          "private_ai_inv_2025_usd_b": 1.82,
+          "cum_private_ai_inv_13_24_usd_b": 7.0,
+          "rel_ai_skill_penetration": 1.25,
+          "z_skill": -0.801,
+          "z_log_cap": -0.794,
+          "talent_surplus_index": -0.007
+        },
+        {
+          "country": "Israel",
+          "private_ai_inv_2025_usd_b": 3.58,
+          "cum_private_ai_inv_13_24_usd_b": 15.0,
+          "rel_ai_skill_penetration": 1.45,
+          "z_skill": -0.485,
+          "z_log_cap": -0.391,
+          "talent_surplus_index": -0.094
+        },
+        {
+          "country": "Canada",
+          "private_ai_inv_2025_usd_b": 4.28,
+          "cum_private_ai_inv_13_24_usd_b": 15.0,
+          "rel_ai_skill_penetration": 1.4,
+          "z_skill": -0.564,
+          "z_log_cap": -0.285,
+          "talent_surplus_index": -0.279
+        },
+        {
+          "country": "United Kingdom",
+          "private_ai_inv_2025_usd_b": 5.9,
+          "cum_private_ai_inv_13_24_usd_b": 28.0,
+          "rel_ai_skill_penetration": 1.25,
+          "z_skill": -0.801,
+          "z_log_cap": -0.094,
+          "talent_surplus_index": -0.707
+        },
+        {
+          "country": "United States",
+          "private_ai_inv_2025_usd_b": 285.88,
+          "cum_private_ai_inv_13_24_usd_b": 471.0,
+          "rel_ai_skill_penetration": 2.1,
+          "z_skill": 0.541,
+          "z_log_cap": 2.217,
+          "talent_surplus_index": -1.675
+        }
+      ]
+    }
+  }
+}

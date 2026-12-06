@@ -1,0 +1,41 @@
+company,fiscal_year,era,revenue_usd_m,headcount,reporting_basis,source
+TCS,FY19,pre_genai,20913.0,417929,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY20,pre_genai,22031.0,448464,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY21,pre_genai,22174.0,469261,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY22,pre_genai,25707.0,592195,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY23,pre_genai,27927.0,614795,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY24,genai_era,29080.0,601546,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY25,genai_era,30179.0,607979,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+TCS,FY26,genai_era,30017.0,584519,Consolidated IFRS,TCS Annual Reports & Q4 Press Releases
+Infosys,FY19,pre_genai,11799.0,228123,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY20,pre_genai,12780.0,242371,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY21,pre_genai,13561.0,259619,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY22,pre_genai,16311.0,314015,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY23,pre_genai,18212.0,343234,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY24,genai_era,18562.0,317240,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY25,genai_era,19277.0,323578,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+Infosys,FY26,genai_era,20158.0,328594,Consolidated IFRS,Infosys Annual Reports & IFRS Data Sheets
+HCLTech,FY19,pre_genai,8632.0,137796,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY20,pre_genai,9936.0,150287,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY21,pre_genai,10175.0,168977,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY22,pre_genai,11481.0,208877,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY23,pre_genai,12586.0,225944,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY24,genai_era,13270.0,219236,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY25,genai_era,13840.0,218620,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+HCLTech,FY26,genai_era,14664.0,227181,Consolidated US GAAP,HCLTech Annual Reports & US GAAP Filings
+Wipro,FY19,pre_genai,8121.7,171492,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY20,pre_genai,8252.8,180529,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY21,pre_genai,8136.5,197712,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY22,pre_genai,10355.9,243128,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY23,pre_genai,11159.5,258744,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY24,genai_era,10805.3,234054,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY25,genai_era,10511.5,233346,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Wipro,FY26,genai_era,10478.1,242156,IT Services Segment,Wipro Q4 & Annual Earnings Press Releases
+Tech Mahindra,FY19,pre_genai,4970.5,121082,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY20,pre_genai,5181.9,125236,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY21,pre_genai,5111.1,121054,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY22,pre_genai,5997.8,151173,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY23,pre_genai,6607.0,152400,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY24,genai_era,6277.0,145455,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY25,genai_era,6264.0,148731,Consolidated,Tech Mahindra Annual Reports & Q4 Releases
+Tech Mahindra,FY26,genai_era,6385.0,147623,Consolidated,Tech Mahindra Annual Reports & Q4 Releases

@@ -1,0 +1,11 @@
+year,any_ai_adoption_pct,genai_adoption_pct,enterprise_scaling_pct,any_ebit_impact_pct,high_ebit_5pct_plus,period
+2017,20,,,,,baseline
+2018,47,,,,,pre_genai
+2019,58,,,,,pre_genai
+2020,50,,,,,pre_genai
+2021,56,,,,,pre_genai
+2022,50,,,,,pre_genai
+2023,55,33,,,,genai_era
+2024,78,71,,,,genai_era
+2025,88,79,38,39,6,genai_era
+2026,89,,44,37,6,genai_era

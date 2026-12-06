@@ -1,0 +1,8 @@
+city,tier,talent_share_pct,est_workforce_k,primary_specialization
+Bengaluru,Tier-1,34,802.4,"Product Engineering, Deep-Tech & Core AI/ML"
+Hyderabad,Tier-1,14,330.4,"Enterprise Platforms, BFSI & Cloud/AI"
+Pune,Tier-1,13,306.8,"Automotive, ER&D & Industrial Engineering"
+Chennai,Tier-1,12,283.2,"Manufacturing Tech, Auto & Large Captive Units"
+Mumbai,Tier-1,11,259.6,"BFSI, Financial Services & Consulting"
+Delhi NCR,Tier-1,10,236.0,"Corporate Ops, Retail/CPG, Consulting & Next-Gen BPM"
+Tier-2/3 Emerging,Tier-2/3,6,141.6,"Coimbatore, Ahmedabad, Kochi, Kolkata, Vadodara"
